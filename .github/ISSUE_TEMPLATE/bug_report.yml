@@ -1,0 +1,37 @@
+name: 问题反馈
+description: 报告页面、通知、文档或使用问题。
+title: "[问题] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issue 为公开内容。请勿提交 API 密钥、密码、验证码、个人账户资料或未脱敏的截图。
+        涉及具体账户、订单或资金的问题，请使用平台内客服。
+  - type: dropdown
+    id: client
+    attributes:
+      label: 使用端
+      options:
+        - 网页版
+        - Android
+        - iOS
+        - 文档
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 请说明预期结果与实际结果。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 复现步骤
+      description: 请描述出现问题前的操作，并补充设备或浏览器版本。
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: 脱敏截图或补充说明
