@@ -50,6 +50,42 @@ Lianyun brings crypto trading information, AI signal analysis, copy trading, and
 
 相关关键词：币圈博主、加密货币 KOL、交易信号聚合、AI 交易信号解析、博主自动跟单、合约跟单、模拟跟单、KOL 排行榜、量化策略、交易消息通知。
 
+## 自动跟单教程
+
+以下以 Gate 平台为例，其他平台可参考相同流程，具体操作以平台当前页面为准。
+
+### 1. 进入跟单页面
+
+进入跟单页面，点击右上角的设置图标。
+
+<a href="https://duo.lianyunsq.cc"><img src="assets/copy-trading-settings.png" alt="进入跟单页面，点击右上角设置图标" width="320" /></a>
+
+### 2. 创建并绑定 Gate API
+
+API 是交易所对外提供操作账户的接口。绑定 API 后，平台可以根据跟单配置，通过交易所接口执行合约交易。
+
+进入 API 设置页面，打开页面内的“芝麻 API 配置教程”，按说明创建 Gate API。将 API Key 和 API Secret 填入对应位置，点击“验证并保存”。保存成功后，即可继续配置自动跟单。
+
+**注意：原教程要求在绑定 API 前，向交易所合约账户划转 USDT；合约账户余额为 0 时会绑定失败。**
+
+<a href="https://duo.lianyunsq.cc"><img src="assets/copy-trading-api.png" alt="Gate API 设置页面，填写 API Key 和 API Secret 后验证并保存" width="720" /></a>
+
+### 3. 选择跟单博主
+
+绑定 API 成功后，在首页选择你要跟单的博主，点击“跟单”。
+
+<a href="https://duo.lianyunsq.cc"><img src="assets/copy-trading-blogger.png" alt="在首页选择博主并点击跟单" width="320" /></a>
+
+这里可以选择“自定义配置”或“使用同款配置”。“使用同款配置”会采用页面所展示的实盘跟单配置；也可以根据自己的需求选择自定义配置。
+
+核对配置后，点击确认开启跟单，系统便会开启自动跟单。
+
+<a href="https://duo.lianyunsq.cc"><img src="assets/copy-trading-config.png" alt="选择自定义或同款配置，核对后确认开启跟单" width="820" /></a>
+
+截图中的金额、杠杆、收益与其他参数为界面示例，不是推荐配置。确认前请了解各项参数及风险，尤其是杠杆、保证金模式、持仓数量和止盈止损设置。
+
+**[进入链云，查看并配置自动跟单](https://duo.lianyunsq.cc)**
+
 ## 页面预览
 
 <details open>
